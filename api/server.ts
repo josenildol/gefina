@@ -27,7 +27,11 @@ app.use((_request, response) => {
     }
   });
 });
-
 //process.loadEnvFile('./.env');
 
-app.listen(Number(process.env.PORT));
+//app.listen(Number(process.env.PORT));
+const PORT = Number(process.env.PORT || 3000);
+
+app.listen(PORT, () => {
+  console.log(`GEFINA API rodando em http://localhost:${PORT}`);
+});
