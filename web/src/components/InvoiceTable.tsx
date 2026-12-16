@@ -1,5 +1,5 @@
 import InvoiceRow  from './InvoiceRow.tsx';
-import { Invoice } from './invoiceType.ts';
+import { Invoice } from '../types/invoiceType.ts';
 
 interface InvoiceTableProps {
     datas : Invoice[]
